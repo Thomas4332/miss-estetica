@@ -54,7 +54,7 @@ a{color:inherit;text-underline-offset:.22em}
 .enviar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:28px}
 
 .duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 72px;align-items:center}
-.duas>div>p{margin-top:20px}.duas>div>.botao{margin-top:28px}
+.duas>div>p{margin-top:20px}.duas>div>.botao{margin:28px 8px 0 0}
 .terracota h2{color:#fff}.terracota p{color:#fff}
 .cartao{background:#fff;border-radius:6px;padding:32px;display:grid;gap:8px}
 .cartao label{font-weight:600;color:var(--oliva)}
